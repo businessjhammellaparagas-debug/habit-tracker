@@ -1,0 +1,6 @@
+{
+  "name": "Genesis Habit Tracker",
+  "description": "A high-fidelity liquid glass UI habit tracker showcasing dynamic material lighting, physical glass refractions, and a four-tiered Z-index layering system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
